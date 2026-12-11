@@ -4,7 +4,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (FATEC) certificado em AWS e
 
 [![Stack](https://skillicons.dev/icons?i=aws,python,mysql,java,js,linux,git,github)](https://skillicons.dev)
 
-[![Gráfico de Contribuições](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LeRonchi&theme=github-compact)](https://github.com/LeRonchi)
+![Estatísticas do GitHub](profile/stats.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandroronchi-ti)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leandrob.ronchi@gmail.com)
