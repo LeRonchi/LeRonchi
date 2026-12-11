@@ -18,7 +18,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight
+          options: username=${{ github.repository_owner }}&custom_title=Commits%20no%20GitHub&hide=stars,prs,issues,contribs&show_icons=true&hide_rank=false&ring_color=38bdf8&border_radius=12&theme=tokyonight
           path: profile/stats.svg
           token: ${{ secrets.GH_STATS_TOKEN }}
 
