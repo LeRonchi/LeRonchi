@@ -1,4 +1,13 @@
-## Hi there 👋
+![Capa](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E293B&height=180&section=header&text=Leandro%20Ronchi&fontSize=42&fontColor=F8FAFC&fontAlignY=38)
+
+Estudante de Análise e Desenvolvimento de Sistemas (FATEC) certificado em AWS e OCI, com foco em provisionamento e automação em nuvem, buscando estágio em Computação em Nuvem, Infraestrutura ou Back-end.
+
+[![Stack](https://skillicons.dev/icons?i=aws,python,mysql,java,js,linux,git)](https://skillicons.dev)
+
+[![Gráfico de Contribuições](https://github-readme-activity-graph.vercel.app/graph?username=LeRonchi&theme=github-compact)](https://github.com/LeRonchi)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandroronchi-ti)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leandrob.ronchi@gmail.com)
 
 <!--
 **LeRonchi/LeRonchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
