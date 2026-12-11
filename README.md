@@ -2,7 +2,7 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas (FATEC) certificado em AWS e OCI, com foco em provisionamento e automação em nuvem, buscando estágio em Computação em Nuvem, Infraestrutura ou Back-end.
 
-[![Stack](https://skillicons.dev/icons?i=aws,python,mysql,java,js,linux,git)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=aws,python,mysql,java,js,linux,git,github)](https://skillicons.dev)
 
 [![Gráfico de Contribuições](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LeRonchi&theme=github-compact)](https://github.com/LeRonchi)
 
